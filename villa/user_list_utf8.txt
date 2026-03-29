@@ -1,0 +1,3 @@
+﻿id	email	is_active	name	password	phone	role_id
+1	adeshpagar17@gmail.com		Adesh	$2a$10$GLxtw9SeBi4Gus3/PronCO.qMtNIt2Q1w1PQC4KVLsRrGqgMxabOu	7249227517	1
+2	samidhalahane9@gmail.com		samidha	$2a$10$6fuGNUjwf.h6l57R4p7Ab.pDG3OuOgDIjkkCXwRK.Ds984ncbJKJ6	9876543210	1

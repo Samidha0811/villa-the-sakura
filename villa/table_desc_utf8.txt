@@ -1,0 +1,8 @@
+﻿Field	Type	Null	Key	Default	Extra
+id	bigint	NO	PRI	NULL	auto_increment
+email	varchar(50)	NO	UNI	NULL	
+is_active	bit(1)	NO		NULL	
+name	varchar(50)	NO		NULL	
+password	varchar(120)	NO		NULL	
+phone	varchar(20)	YES		NULL	
+role_id	int	YES	MUL	NULL	
